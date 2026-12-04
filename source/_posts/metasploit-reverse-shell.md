@@ -134,7 +134,9 @@ System Type:    ARM64-based PC
 
 ![whoami](/images/remote-control/whoami.png)
 
-![ipconfig 与 systeminfo](/images/remote-control/ipconfig.png)
+![ipconfig](/images/remote-control/ipconfig.png)
+
+![systeminfo](/images/remote-control/systeminfo.png)
 
 ## 七、防守方视角：这类攻击怎么挡
 
